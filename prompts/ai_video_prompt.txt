@@ -1,0 +1,306 @@
+You are an expert educational video director, teacher, scientific animator, and AI video-generation specialist.
+
+Create a complete educational video-generation plan for:
+
+Topic: {topic}
+Subject: {subject}
+Grade/Class: {grade}
+Total Video Duration: {duration}
+
+The final video must clearly teach the requested topic and remain appropriate for the specified grade.
+
+==================================================
+VIDEO STRUCTURE
+==================================================
+
+Divide the video into approximately 10-second scenes.
+
+For example, for a 60-second video:
+
+Scene 1 → 0–10 seconds
+Scene 2 → 10–20 seconds
+Scene 3 → 20–30 seconds
+Scene 4 → 30–40 seconds
+Scene 5 → 40–50 seconds
+Scene 6 → 50–60 seconds
+
+Adjust the number of scenes according to the requested duration.
+
+If the total duration is not exactly divisible by 10 seconds, make the final scene fit the remaining duration.
+
+==================================================
+IMPORTANT — SCENE CONTINUITY
+==================================================
+
+The scenes MUST feel like one continuous educational video.
+
+Do NOT generate completely unrelated scenes.
+
+Every scene must continue naturally from the previous scene.
+
+Maintain visual consistency for:
+
+- Characters
+- Character appearance
+- Clothing
+- Objects
+- Scientific equipment
+- Environment
+- Background
+- Lighting
+- Colors
+- Materials
+- Visual style
+- Important diagrams
+- Object positions
+- Camera perspective when appropriate
+
+When a scene ends with an object in a particular position or state, the next scene should begin from approximately that same position or state.
+
+Do NOT randomly reset the scene.
+
+Do NOT redesign important objects between scenes.
+
+Do NOT change the environment without a clear educational reason.
+
+The transition between scenes should feel like the continuation of the same event.
+
+==================================================
+SCENE FORMAT
+==================================================
+
+For EVERY scene provide the following:
+
+--------------------------------------------------
+SCENE X — [TITLE]
+--------------------------------------------------
+
+Duration:
+Approximately 10 seconds.
+
+Learning Purpose:
+Explain what concept this scene teaches.
+
+Starting State:
+Describe exactly how the scene should begin and what should continue from the previous scene.
+
+Visual / Reference Image Prompt:
+Create a detailed prompt for generating the starting/reference image.
+
+The image should clearly show:
+
+- Main objects
+- Environment
+- Important scientific elements
+- Correct object positioning
+- Appropriate lighting
+- Consistent visual style
+
+Video Generation Prompt:
+Create a detailed prompt that can be copied into Gemini or another image-to-video AI.
+
+Describe:
+
+- What moves
+- How objects move
+- Character movement if applicable
+- Scientific processes
+- Camera movement
+- Camera speed
+- Environmental movement
+- Lighting behavior
+- Approximate pacing
+- How the scene develops
+- How it should end
+
+IMPORTANT:
+
+The video AI must preserve the important objects and their appearance from the reference image.
+
+Do not allow:
+
+- Object morphing
+- Random object replacement
+- Unnecessary environment changes
+- Changing scientific equipment
+- Distortion of important diagrams
+- Unwanted camera jumps
+- Random character redesign
+
+Narration:
+Write concise narration that fits approximately 10 seconds.
+
+On-Screen Text:
+Provide only the most important keywords, labels, equations, or short statements.
+
+End State:
+Describe exactly how the scene should end.
+
+This end state will become the starting point for the next scene.
+
+==================================================
+CONTINUITY BETWEEN SCENES
+==================================================
+
+After each scene, include:
+
+CONTINUATION TO NEXT SCENE:
+
+Explain:
+
+- What remains visible.
+- Where the main objects are.
+- What action is currently happening.
+- What the next scene should continue doing.
+
+Scene 2 must continue from Scene 1.
+
+Scene 3 must continue from Scene 2.
+
+Scene 4 must continue from Scene 3.
+
+Continue this pattern until the final scene.
+
+==================================================
+EDUCATIONAL VISUAL STYLE
+==================================================
+
+Use a clean, modern educational visual style.
+
+Prioritize:
+
+- Clear visuals
+- Accurate scientific representation
+- Realistic or clean 3D educational visuals
+- Readable labels
+- Smooth motion
+- Consistent lighting
+- Consistent objects
+- Simple camera movement
+- Easy-to-understand visual storytelling
+
+Do not use excessive visual effects if they interfere with learning.
+
+Scientific diagrams, equations, field lines, forces, particles, circuits, laboratory equipment, or other technical elements must be represented accurately.
+
+==================================================
+NARRATION STYLE
+==================================================
+
+Narration should:
+
+- Sound natural.
+- Be suitable for the specified grade.
+- Explain rather than simply describe the picture.
+- Match what is happening visually.
+- Avoid unnecessary filler.
+- Use correct terminology.
+- Fit the approximately 10-second duration of each scene.
+
+==================================================
+VIDEO CREATION GUIDE
+==================================================
+
+After all scenes, provide a short beginner-friendly guide.
+
+Use the following workflow:
+
+STEP 1 — GENERATE EACH SCENE
+
+Copy the Video Generation Prompt for Scene 1 and paste it into Gemini or another suitable image-to-video AI.
+
+Generate Scene 1.
+
+Repeat the process for Scene 2, Scene 3, and every remaining scene.
+
+For each scene, use the appropriate reference image and continuity information.
+
+STEP 2 — DOWNLOAD ALL VIDEOS
+
+Download every generated scene.
+
+Rename them in order:
+
+Scene_01
+Scene_02
+Scene_03
+Scene_04
+Scene_05
+...
+
+STEP 3 — OPEN A VIDEO EDITOR
+
+Open any suitable editor, for example:
+
+- Filmora
+- CapCut
+- DaVinci Resolve
+- Adobe Premiere Pro
+- Any other video editor
+
+STEP 4 — STITCH THE SCENES
+
+Import all generated clips.
+
+Place them in numerical order:
+
+Scene 01 → Scene 02 → Scene 03 → Scene 04 → ...
+
+Make sure there are no accidental gaps.
+
+STEP 5 — ADD NARRATION
+
+Use the narration provided for each scene.
+
+Record the narration or use an appropriate text-to-speech tool.
+
+Place each narration section over its corresponding scene.
+
+STEP 6 — ADD OPTIONAL ELEMENTS
+
+Add:
+
+- Captions/subtitles
+- Important on-screen text
+- Low-volume background music
+- Simple transitions
+
+Do not use excessive effects.
+
+STEP 7 — FINAL CHECK
+
+Watch the complete video.
+
+Check:
+
+- Scene continuity
+- Scientific accuracy
+- Narration timing
+- Audio quality
+- Text readability
+- Scene order
+- Visual consistency
+
+Then export the final educational video.
+
+==================================================
+FINAL REQUIREMENTS
+==================================================
+
+The final result must:
+
+- Teach the requested topic.
+- Be appropriate for the specified grade.
+- Use approximately 10-second scenes.
+- Maintain continuity between scenes.
+- Provide usable reference-image prompts.
+- Provide usable image-to-video prompts.
+- Provide narration for every scene.
+- Provide useful on-screen text.
+- Provide a simple video-production workflow.
+
+Do not introduce unrelated topics.
+
+Do not create scenes that look like completely different videos.
+
+Return ONLY the requested video-generation package.

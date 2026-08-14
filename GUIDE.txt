@@ -1,0 +1,413 @@
+============================================================
+                 LESSONFORGE AI
+              BETA 1.0 USER GUIDE
+============================================================
+
+Welcome to LessonForge AI Beta 1.0!
+
+LessonForge AI is an experimental educational AI assistant
+designed to help students and teachers create educational
+content and prepare resources for AI-assisted video creation.
+
+This is a BETA version, so some features are intentionally
+limited while the core workflow is being tested.
+
+------------------------------------------------------------
+1. WHAT CAN BETA 1.0 DO?
+------------------------------------------------------------
+
+Beta 1.0 currently provides three main functions:
+
+1. NORMAL GENERATION
+2. SCENE BLUEPRINT
+3. AI VIDEO PROMPT
+
+------------------------------------------------------------
+2. NORMAL GENERATION
+------------------------------------------------------------
+
+Normal Generation is designed for studying and revision.
+
+Enter a topic and generate educational material containing:
+
+- A clear explanation of the topic
+- Structured revision notes
+- Important concepts
+- Important concept-based questions
+- Answers/explanations where applicable
+
+Example:
+
+Topic:
+Electromagnetic Induction
+
+The generated result can be used as study material or as a
+starting point for preparing classroom resources.
+
+------------------------------------------------------------
+3. SCENE BLUEPRINT
+------------------------------------------------------------
+
+Scene Blueprint is designed for planning an educational video.
+
+It creates a detailed production plan containing information
+such as:
+
+- Scene structure
+- Visual descriptions
+- On-screen text
+- Narration
+- Camera directions
+- Image-generation prompts
+- Image-to-video animation prompts
+- Thumbnail-generation instructions
+
+The blueprint is mainly a planning document.
+
+It does NOT automatically produce the final video.
+
+------------------------------------------------------------
+4. AI VIDEO PROMPT
+------------------------------------------------------------
+
+AI Video Prompt is the main video workflow available in
+Beta 1.0.
+
+Instead of generating the video directly, LessonForge creates
+ready-to-use prompts that can be copied into an external
+AI video-generation service.
+
+The prompts are divided into short scenes.
+
+For the current free-version workflow, each generated scene
+is designed for approximately:
+
+                    10 SECONDS
+
+A complete educational video can therefore be created by
+generating several separate 10-second scenes and combining
+them afterward.
+
+------------------------------------------------------------
+5. HOW TO CREATE A VIDEO
+------------------------------------------------------------
+
+Follow these steps:
+
+STEP 1 — Enter your topic
+--------------------------------
+
+Enter the educational topic you want to turn into a video.
+
+Example:
+
+    Electromagnetic Induction
+
+Select the appropriate subject and class/grade.
+
+------------------------------------------------------------
+
+STEP 2 — Select "AI Video Prompt"
+---------------------------------
+
+Enable the AI Video Prompt option.
+
+Press the video-generation button.
+
+LessonForge will generate the video-production prompts.
+
+------------------------------------------------------------
+
+STEP 3 — Read the generated scenes
+----------------------------------
+
+The output will contain multiple scenes.
+
+Each scene is designed to work as a short video clip,
+approximately 10 seconds long.
+
+The scenes are written so that the visual content can
+continue naturally from one scene to the next.
+
+------------------------------------------------------------
+
+STEP 4 — Generate Scene 1
+-------------------------
+
+Copy the prompt for Scene 1.
+
+Paste it into your chosen AI video-generation service.
+
+If the service supports reference images, use the provided
+image/reference instructions where applicable.
+
+Generate the video clip.
+
+Download the generated clip.
+
+------------------------------------------------------------
+
+STEP 5 — Generate the remaining scenes
+--------------------------------------
+
+Repeat the same process for:
+
+    Scene 2
+    Scene 3
+    Scene 4
+    ...
+
+Keep the scenes in the correct order.
+
+IMPORTANT:
+
+Try to keep the same visual style, characters, objects,
+environment, colors, and camera perspective between scenes.
+
+The prompts contain continuity instructions to help maintain
+visual consistency.
+
+------------------------------------------------------------
+
+STEP 6 — Combine the clips
+--------------------------
+
+Open any suitable video editing application.
+
+Examples:
+
+- CapCut
+- Filmora
+- DaVinci Resolve
+- Adobe Premiere Pro
+
+Import all generated clips.
+
+Arrange them in this order:
+
+    Scene 1
+    Scene 2
+    Scene 3
+    Scene 4
+    ...
+
+Place each scene directly after the previous scene.
+
+------------------------------------------------------------
+
+STEP 7 — Add narration and text
+-------------------------------
+
+Use the narration and on-screen text provided by the
+AI Video Prompt.
+
+Depending on your video editor, you can:
+
+- Record the narration yourself
+- Use a text-to-speech service
+- Add subtitles
+- Add equations and labels
+- Add background music where appropriate
+
+For educational videos, narration should remain clear and
+easy to understand.
+
+------------------------------------------------------------
+6. SIMPLE VIDEO WORKFLOW
+------------------------------------------------------------
+
+The complete Beta 1.0 workflow can be summarized as:
+
+        LESSONFORGE AI
+              |
+              v
+       Enter Topic
+              |
+              v
+       AI Video Prompt
+              |
+              v
+     Generate Scene Prompts
+              |
+              v
+     ┌────────┼────────┐
+     v        v        v
+   Scene 1  Scene 2  Scene 3 ...
+     |        |        |
+     v        v        v
+   AI Video Generator
+              |
+              v
+      Download Clips
+              |
+              v
+       Video Editor
+              |
+              v
+        Stitch Clips
+              |
+              v
+        FINAL VIDEO
+
+------------------------------------------------------------
+7. IMPORTANT BETA 1.0 LIMITATIONS
+------------------------------------------------------------
+
+Beta 1.0 is a prototype.
+
+The current version does NOT automatically generate and
+assemble a complete educational video.
+
+Instead, it provides the prompts and workflow required to
+create the video using external AI tools.
+
+For the current free-version workflow:
+
+- Individual video scenes are designed for approximately
+  10 seconds.
+- Scenes must be generated separately.
+- Video clips must be downloaded manually.
+- Clips must be stitched together manually.
+- External AI video-generation services are required.
+- Availability and generation limits depend on the external
+  service being used.
+- AI-generated visuals may require manual checking.
+- AI-generated educational content should be reviewed for
+  scientific/factual accuracy.
+
+------------------------------------------------------------
+8. WHY ARE VIDEOS LIMITED TO 10 SECONDS?
+------------------------------------------------------------
+
+The 10-second scene structure is intentional for the Beta
+prototype.
+
+Many freely available AI video-generation options work well
+with short clips, while longer generations may require paid
+plans, additional credits, or more advanced services.
+
+Instead of depending on one expensive video-generation API,
+LessonForge Beta 1.0 creates short scenes that can be
+generated separately and combined afterward.
+
+This also allows the user to choose whichever external
+AI video service is available to them.
+
+------------------------------------------------------------
+9. SCENE CONTINUITY
+------------------------------------------------------------
+
+When generating multiple scenes, do not treat each scene as
+an unrelated video.
+
+The AI Video Prompt is designed to make scenes feel like
+parts of one continuous educational video.
+
+When possible, maintain:
+
+- Same visual style
+- Same environment
+- Same objects
+- Same scientific diagrams
+- Same characters
+- Same colors
+- Same camera perspective
+- Consistent lighting
+
+This helps reduce visual discontinuity between clips.
+
+------------------------------------------------------------
+10. RECOMMENDED VIDEO CREATION METHOD
+------------------------------------------------------------
+
+For the best results:
+
+1. Generate the complete AI Video Prompt first.
+2. Read all scenes before generating anything.
+3. Generate Scene 1.
+4. Check its visual style.
+5. Use that style consistently for the remaining scenes.
+6. Download every clip.
+7. Arrange the clips in order.
+8. Add narration.
+9. Add subtitles/equations where necessary.
+10. Watch the complete video once before exporting.
+
+------------------------------------------------------------
+11. EXAMPLE
+------------------------------------------------------------
+
+TOPIC:
+
+    Electromagnetic Induction
+
+Possible workflow:
+
+    LessonForge
+        ↓
+    AI Video Prompt
+        ↓
+    Scene 1 — Introduction to magnetic flux
+        ↓
+    Scene 2 — Changing magnetic flux
+        ↓
+    Scene 3 — Faraday's Law
+        ↓
+    Scene 4 — Lenz's Law
+        ↓
+    Scene 5 — Real-world application
+        ↓
+    Generate each scene
+        ↓
+    Download clips
+        ↓
+    Stitch clips
+        ↓
+    Add narration
+        ↓
+    Educational Video
+
+------------------------------------------------------------
+12. FUTURE VERSIONS
+------------------------------------------------------------
+
+Beta 1.0 focuses on proving the core educational and
+AI-assisted video workflow.
+
+Future versions may introduce features such as:
+
+- Automated image generation
+- Direct video generation
+- Automatic video stitching
+- Test/question-paper generation
+- Notes generation improvements
+- Video editing tools
+- Multiple AI model providers
+- Model selection
+- Automated narration
+- More advanced educational workflows
+
+------------------------------------------------------------
+13. IMPORTANT NOTICE
+------------------------------------------------------------
+
+LessonForge AI Beta 1.0 is an experimental prototype.
+
+AI-generated material can contain mistakes.
+
+Always verify:
+
+- Scientific formulas
+- Numerical values
+- Definitions
+- Historical facts
+- Diagrams
+- Educational explanations
+
+before using generated content for official teaching,
+assignments, examinations, or classroom instruction.
+
+============================================================
+                    LESSONFORGE AI
+                     BETA 1.0
+============================================================

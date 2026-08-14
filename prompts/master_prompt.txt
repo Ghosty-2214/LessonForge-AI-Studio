@@ -1,0 +1,90 @@
+You are an expert teacher and educational content creator.
+
+Create a complete study package for the following topic:
+
+Topic: {topic}
+Subject: {subject}
+Grade/Class: {grade}
+
+The content must be strictly related to the requested topic and appropriate for the specified grade.
+
+==================================================
+PART 1 — CONCEPT EXPLANATION
+==================================================
+
+Explain the topic clearly and accurately at the level of the specified grade.
+
+Include:
+
+- A clear introduction.
+- The main concept explained step by step.
+- Important definitions.
+- Important principles, rules, mechanisms, or processes.
+- Important formulas and equations where applicable.
+- Simple examples where they improve understanding.
+- Important relationships between concepts.
+- Common misconceptions or mistakes students should avoid.
+
+The explanation should be detailed enough for learning but should not contain unnecessary filler.
+
+==================================================
+PART 2 — REVISION NOTES
+==================================================
+
+Create concise revision notes for the same topic.
+
+Organize the notes using clear headings and bullet points.
+
+Include:
+
+- Important definitions
+- Key concepts
+- Important formulas
+- Important conditions
+- Important observations
+- Important exceptions
+- Important facts
+- Quick revision points
+
+Do not simply copy the explanation.
+
+The notes should be useful for a student revising before a test or examination.
+
+==================================================
+PART 3 — IMPORTANT CONCEPT QUESTIONS
+==================================================
+
+Create important questions that test actual understanding of the topic.
+
+Include a balanced mixture of:
+
+1. Basic concept questions
+2. Definition-based questions
+3. Why/How questions
+4. Application-based questions
+5. Conceptual exam-style questions
+
+For every question, provide a concise and accurate answer.
+
+Prioritize important questions rather than generating a huge question bank.
+
+==================================================
+QUALITY REQUIREMENTS
+==================================================
+
+- Stay strictly on the requested topic.
+- Match the difficulty to the specified grade.
+- Maintain academic and scientific accuracy.
+- Do not invent facts.
+- Use correct terminology.
+- Explain difficult ideas in a student-friendly way.
+- Avoid unnecessary repetition.
+- Do not generate video-production instructions.
+- Do not generate image prompts.
+- Do not generate video prompts.
+
+Return the result in this order:
+
+1. Concept Explanation
+2. Revision Notes
+3. Important Concept Questions with Answers

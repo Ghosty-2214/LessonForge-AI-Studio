@@ -1,0 +1,6 @@
+google-genai
+customtkinter
+reportlab
+Pillow
+httpx
+huggingface_hub
